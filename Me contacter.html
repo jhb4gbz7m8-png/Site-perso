@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale">
+        <link rel="stylesheet" href= "style.css">
+    </head>
+<body>
+    <p class="menu"><a href="index.html">Accueil</a><a href="Mes loisirs.html">Loisirs</a></li><a href="Me contacter.html">Contact</a></li></p>
+    <h1>Me contacter</h1>
+    <p>Brazzaville, République du Congo</p>
+    <p>Téléphone:<a href="tel:+242060000000">06 000 00 00</a></p>
+    <p>Courriel:<a href="mailto:inganifredy@gmail.com">inganifredy@gmail.com</a></p>
+
+    <h2>Ecrivez-moi</h2>
+    <form action="mailto:inganifredy@gmail.com" method="post" enctype="text/plain">
+    <label for="nom">Votre nom</label>
+    <input id="nom" name="nom" type="text" required>
+
+    <label for="courriel">Votre courriel</label>
+    <input id="courriel" name="courriel" type="email" required>
+
+    <label for="objet"> Objet</label>
+    <select id="objet">Objet</label>
+    <option>Proposition de Stage</option>
+    <option>Projet Web</option>
+    <option>Autre</option>
+    </select>
+
+    <label for="message">Votre message</label>
+    <textarea id="message" name="message" row="5" maxlength="500" required></textarea>
+
+    <label><input type="checkbox" name="copie">Recevoir une copie></label>
+
+    <button type="Submit">Envoyer</button>
+</form>
+    <p><a href="index.html">Retour à l'accueil</a></p>
+</body>
+</html>

@@ -1,0 +1,160 @@
+/* style.css - feuille de style de mon site personnel */
+
+/* 1. La page entière */
+body {
+  background-color: #fff;
+  font-family: arial; Helvetica, sans-serif;
+  color: #000;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 2.Les litres */
+h1 {
+  color: #5f13d8;
+  font-size: 2.2em;
+}
+
+h2 {
+  color: #000;
+  border-bottom: 3px solid #000;
+  padding-bottom: 4px;
+  margin-top: 30px;
+}
+
+/* 3. Les liens et le séparateur */
+a {
+  color: #000;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #CCCCCC;
+}
+/* 4. Classes et identifiant */
+.centre {
+  text-align: center;
+}
+
+#photo-profil {
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 4px solid #2014c7;
+}
+
+.menu {
+  background-color: #1221ec;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.menu a {
+  color: #ffffff;
+  font-weight: bold;
+  margin: 0 12px;
+}
+
+/* 5. Les tableaux */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #ffffff;
+  margin-bottom: 20px;
+}
+
+caption {
+  font-weight: bold;
+  padding: 8px;
+}
+
+th, td {
+  border: 1px solid #eb1313;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #081d44;
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+/* 6. Le formulaire */
+a {
+  color: #000;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+form {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+input, select, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #AAAAAA;
+  border-radius: 5px;
+  font-family: inherit;
+  font-style: 1em;
+}
+
+input[type="checkbox"] {
+  width: auto;
+}
+
+input:focus, select:focus, textarea:focus  {
+  outline: 2px solid #E8B10D;
+}
+
+button {
+  margin-top: 15px;
+  background-color: #0b2680;
+  color: #ffffff;
+  border: none;
+  padding: 10px 25ox;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0E4D2F;
+}
+
+/* 7. Sur les petits écrans(téléphones) */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  h1 {
+    font-size: 1.6em;
+  }
+  .menu a {
+    display: block;
+    margin: 6px 0;
+  }
+}
